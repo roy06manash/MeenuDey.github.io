@@ -1,10 +1,39 @@
-### Hi there 👋
-- 🏛️ I’m Meenu Rani Dey from India
-- 🔭 I received my Ph.D (2025) from the Dept. of Computer Science and Engineering, IIT Guwahati, India
-- 🏫 I received my Masters (2012) from the Dept. of Computer Science and Engineering, NIT Allahabad, India
-- 🚀 Always passonate about new research and technologies to drive my growth
+# NGS Lab – IIT Guwahati
 
-### Skills
-- 👨🏽‍💻 Python, C, C++, Java, HTML, CSS, SUMO, Wordpress
-- 🙋 Always played leadership role. Please check my website (https://mlswagat.github.io/)
-- 🎫 Check my research publications (https://scholar.google.com/citations?hl=en&user=472vhAQAAAAJ)
+Welcome to the official website repository of the **NGS Lab, Department of Computer Science and Engineering, Indian Institute of Technology Guwahati (IIT Guwahati), India.**
+
+## 🌐 Lab Website
+
+Visit our official website:
+
+https://roy06manash.github.io/MeenuDey.github.io/
+
+## About the Lab
+
+The NGS Lab focuses on research, innovation, and development in its areas of interest. The website provides information about the lab, its research activities, publications, team members, achievements, and events.
+
+## Website Sections
+
+- **Home:** Introduction to NGS Lab.
+- **Research:** Research areas and ongoing work.
+- **People:** Principal Investigator and lab members.
+- **Publications:** Journal and conference publications.
+- **Gallery:** Lab activities and photographs.
+- **News:** Latest updates and announcements.
+- **Achievements:** Lab achievements and recognitions.
+
+## Repository Contents
+
+This repository contains the HTML, CSS, images, and other resources used to build and maintain the NGS Lab website.
+
+## Website Maintenance
+
+The website is maintained through GitHub. Authorized collaborators can update the website files and contribute necessary corrections and improvements.
+
+## Contact
+
+For information about the lab, research opportunities, or other queries, please visit the official website.
+
+**NGS Lab**  
+Department of Computer Science and Engineering  
+Indian Institute of Technology Guwahati, India.
